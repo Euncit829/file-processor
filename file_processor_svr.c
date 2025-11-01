@@ -1,4 +1,4 @@
-/* * file_processor_svr.c (서버 프로그램) - [수정됨]
+/* * file_processor_svr.c (서버 프로그램) 
  * * 역할:
  * 1. 클라이언트(file_processor_clnt)가 연결할 때까지 대기합니다.
  * 2. FIFO(Named Pipe)를 통해 클라이언트로부터 '처리 모드'를 먼저 받습니다.
